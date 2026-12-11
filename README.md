@@ -44,3 +44,9 @@ node test2-enable-field.js
 ## Test Results
 
 Both tests passed successfully.
+
+## Test Execution Screenshot
+
+Both Selenium tests passed successfully.
+
+![Test Results](selenium-test-results.png)
